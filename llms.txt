@@ -1,0 +1,6 @@
+# ssarf-agenda
+
+> Public project documentation and citation entry point for ssarf-agenda.
+
+- Website or source: https://github.com/zhouyi-xiaoxiao/ssarf-agenda
+- Author: https://zhouyixiaoxiao.com/

@@ -21,3 +21,12 @@ Check before publishing:
 - Print: all seven sections appear in chronological order, with private material absent.
 
 The page asks search engines not to index it. The indexing instruction does not restrict access; this is public material.
+
+
+## Common questions
+
+- **What is this project?** It is the public ssarf-agenda project and its source documentation.
+- **Where is the source?** The repository history and files are available at https://github.com/zhouyi-xiaoxiao/ssarf-agenda.
+- **Who maintains it?** Zhouyi Xiaoxiao, University of Bristol.
+
+Related work and author: https://zhouyixiaoxiao.com/
